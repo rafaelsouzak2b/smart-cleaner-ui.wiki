@@ -5,16 +5,16 @@ Aqui está contido a descrição das principais funcionalidades e uma descriçã
 
 **Link para acesso do projeto**
 
-Para acessar o projeto em produção visite: [SmartCleaner](http://production.eba-32pvrax3.us-east-1.elasticbeanstalk.com/){:target="_blank"}
+Para acessar o projeto em produção visite: <a href="http://production.eba-32pvrax3.us-east-1.elasticbeanstalk.com/" target="_blank">SmartCleaner</a>
+
 
 
 ## 1. Como rodar o projeto
 Para mais informações sobre como rodar o projeto você deve acessar os README no repositório de cada um dos respectivos projetos.
 
-[- SmartCleaner API - Gin Gonic](https://github.com/rafaelsouzak2b/smart-cleaner-api/){:target="_blank"}
+ <a href="https://github.com/rafaelsouzak2b/smart-cleaner-api/" target="_blank">- SmartCleaner API - Gin Gonic</a>
  <br><br>
-[- SmartCleaner UI - NextJS](https://github.com/rafaelsouzak2b/smart-cleaner-ui/){:target="_blank"}
-
+ <a href="https://github.com/rafaelsouzak2b/smart-cleaner-ui/" target="_blank">- SmartCleaner UI - NextJS</a>
 
 <br>
 
