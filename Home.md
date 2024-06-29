@@ -5,13 +5,16 @@ Aqui está contido a descrição das principais funcionalidades e uma descriçã
 
 **Link para acesso do projeto**
 
-Para acessar o projeto em produção visite: http://production.eba-32pvrax3.us-east-1.elasticbeanstalk.com/
+Para acessar o projeto em produção visite: [SmartCleaner](http://production.eba-32pvrax3.us-east-1.elasticbeanstalk.com/){:target="_blank"}
+
 
 ## 1. Como rodar o projeto
 Para mais informações sobre como rodar o projeto você deve acessar os README no repositório de cada um dos respectivos projetos.
 
-[- SmartCleaner API - Gin Gonic](https://github.com/rafaelsouzak2b/smart-cleaner-api/) <br><br>
-[- SmartCleaner UI - NextJS](https://github.com/rafaelsouzak2b/smart-cleaner-ui/)
+[- SmartCleaner API - Gin Gonic](https://github.com/rafaelsouzak2b/smart-cleaner-api/){:target="_blank"}
+ <br><br>
+[- SmartCleaner UI - NextJS](https://github.com/rafaelsouzak2b/smart-cleaner-ui/){:target="_blank"}
+
 
 <br>
 
@@ -68,6 +71,9 @@ O monitoramento de erros e exceções está sendo realizado pela ferramenta Sent
 
 Os artefatos gerados durante o desenvolvimento do produto serão listados abaixo.
 
-[- Histórias do usuário](https://github.com/rafaelsouzak2b/smart-cleaner-ui/blob/main/Agendamento%20de%20servi%C3%A7o.pdf) <br>
-[- Diagramas do modelo C4](https://github.com/rafaelsouzak2b/smart-cleaner-ui/blob/main/Diagrama.pdf) <br>
-[- Wireframe](https://github.com/rafaelsouzak2b/smart-cleaner-ui/blob/main/SmartCleaner.pdf) <br>
+[- Histórias do usuário](https://github.com/rafaelsouzak2b/smart-cleaner-ui/blob/main/Agendamento%20de%20servi%C3%A7o.pdf){:target="_blank"}
+ <br>
+[- Diagramas do modelo C4](https://github.com/rafaelsouzak2b/smart-cleaner-ui/blob/main/Diagrama.pdf){:target="_blank"}
+ <br>
+[- Wireframe](https://github.com/rafaelsouzak2b/smart-cleaner-ui/blob/main/SmartCleaner.pdf){:target="_blank"}
+ <br>
