@@ -23,6 +23,7 @@ O projeto utiliza NextJs no Frontend e GO com o Framework Gin Gonic no backend. 
 </p>
 
 ## 3. Interface do produto
+O produto conta com diferentes telas que serão destacadas abaixo.
 
 ### 3.1. Tela inicial
 <p align="center">
