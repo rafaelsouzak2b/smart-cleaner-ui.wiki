@@ -71,9 +71,9 @@ O monitoramento de erros e exceções está sendo realizado pela ferramenta Sent
 
 Os artefatos gerados durante o desenvolvimento do produto serão listados abaixo.
 
-[- Histórias do usuário](https://github.com/rafaelsouzak2b/smart-cleaner-ui/blob/main/Agendamento%20de%20servi%C3%A7o.pdf){:target="_blank"}
+[- Histórias do usuário](https://github.com/rafaelsouzak2b/smart-cleaner-ui/blob/main/Agendamento%20de%20servi%C3%A7o.pdf)
  <br>
-[- Diagramas do modelo C4](https://github.com/rafaelsouzak2b/smart-cleaner-ui/blob/main/Diagrama.pdf){:target="_blank"}
+[- Diagramas do modelo C4](https://github.com/rafaelsouzak2b/smart-cleaner-ui/blob/main/Diagrama.pdf)
  <br>
-[- Wireframe](https://github.com/rafaelsouzak2b/smart-cleaner-ui/blob/main/SmartCleaner.pdf){:target="_blank"}
+[- Wireframe](https://github.com/rafaelsouzak2b/smart-cleaner-ui/blob/main/SmartCleaner.pdf)
  <br>
