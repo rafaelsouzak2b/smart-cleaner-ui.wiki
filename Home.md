@@ -64,6 +64,10 @@ O monitoramento de erros e exceções está sendo realizado pela ferramenta Sent
 
 <img width="1428" alt="Screenshot 2024-06-29 at 10 50 52 AM" src="https://github.com/rafaelsouzak2b/smart-cleaner-ui/assets/9921030/cd9d64dd-2432-4e98-9d2c-3393b8cf9df5">
 
-### 6. Artefatos do produto
+## 6. Artefatos do produto
 
+Os artefatos gerados durante o desenvolvimento do produto serão listados abaixo.
 
+[- Histórias do usuário](https://github.com/rafaelsouzak2b/smart-cleaner-ui/blob/main/Agendamento%20de%20servi%C3%A7o.pdf) <br>
+[- Diagramas do modelo C4](https://github.com/rafaelsouzak2b/smart-cleaner-ui/blob/main/Diagrama.pdf) <br>
+[- Wireframe](https://github.com/rafaelsouzak2b/smart-cleaner-ui/blob/main/SmartCleaner.pdf) <br>
